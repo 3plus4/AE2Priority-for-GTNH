@@ -1,0 +1,36 @@
+ae2priority true
+neoecoae true
+gtneverreset true
+sciencenotleisure true
+programmablehatches true
+CcBbAa expected CcBbAa
+Return order (simulation + execution) OK
+AaCcBb expected AaCcBb
+Return order (simulation + execution) OK
+AaCcBb expected AaCcBb
+Return order (simulation + execution) OK
+AaBb expected AaBb
+Return order (simulation + execution) OK
+CcAaBb expected CcAaBb
+Return order (simulation + execution) OK
+NativeECOCpu(LabFixed) QuantumCraftingCpuCluster([P=20]NR) CPU(plain) ECraftingCPUCluster([P=-10]NL) OK
+QuantumCraftingCpuCluster([P=20]NR) CPU(plain) ECraftingCPUCluster([P=-10]NL) NativeECOCpu([P=-50]ECO) OK
+ECraftingCPUCluster([P=300]NL) QuantumCraftingCpuCluster([P=20]NR) CPU(plain) NativeECOCpu([P=-50]ECO) OK
+GUI mixins OK
+@AECPU:180:-30:44:55
+CPU status NBT OK
+Resource palette ffcbccd4 dark=false
+Three modes, wheel steps, ascending, descending, freeze and release OK
+Row badge, normal and long titles OK
+Panel draw OK
+AaCcBb expected AaCcBb
+Return order (simulation + execution) OK
+CcBbAa expected CcBbAa
+Return order (simulation + execution) OK
+CcBbAa expected CcBbAa
+Return order (simulation + execution) OK
+CcBbAa expected CcBbAa
+Return order (simulation + execution) OK
+Same location after rebuild, distinct unnamed CPUs, signed bounds OK
+Button, +100, typed -7, cancel, reload, reset OK
+PASS

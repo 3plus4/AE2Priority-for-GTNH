@@ -1,0 +1,13 @@
+*.jar
+*.class
+*.log
+build/
+out/
+.gradle/
+.idea/
+.vscode/
+*.iml
+.minecraft/
+saves/
+mods/
+config/

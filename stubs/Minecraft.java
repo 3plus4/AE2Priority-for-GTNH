@@ -1,0 +1,1 @@
+package net.minecraft.client; public class Minecraft { public int field_71443_c,field_71440_d; public net.minecraft.client.resources.IResourceManager func_110442_L(){return null;} public static Minecraft func_71410_x(){return null;} public net.minecraft.client.gui.FontRenderer field_71466_p; }
